@@ -3,10 +3,10 @@
     {
       "slug": "ars-vie",
       "status": "published",
-      "order": 1,
+      "order": 3,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 1,
+      "homeOrder": 3,
       "needsEditorialReview": true,
       "title": {
         "pt-BR": "Vieiras",
@@ -223,10 +223,10 @@
     {
       "slug": "aya-kar",
       "status": "published",
-      "order": 2,
+      "order": 4,
       "placement": "featured",
       "showOnHome": true,
-      "homeOrder": 2,
+      "homeOrder": 4,
       "title": {
         "pt-BR": "Kariió",
         "en": "Kariió",
@@ -626,10 +626,10 @@
     {
       "slug": "alp-sc",
       "status": "published",
-      "order": 3,
+      "order": 6,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 3,
+      "homeOrder": 6,
       "title": {
         "pt-BR": "ALPES Catarina",
         "en": "ALPES Catarina",
@@ -695,10 +695,10 @@
     {
       "slug": "gt-lac",
       "status": "published",
-      "order": 4,
+      "order": 2,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 4,
+      "homeOrder": 2,
       "title": {
         "pt-BR": "La Città by Pininfarina",
         "en": "La Città by Pininfarina",
@@ -854,10 +854,10 @@
     {
       "slug": "aya-cas",
       "status": "published",
-      "order": 5,
+      "order": 7,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 5,
+      "homeOrder": 7,
       "title": {
         "pt-BR": "AYA Casas",
         "en": "AYA Casas",
@@ -958,10 +958,10 @@
     {
       "slug": "hsa-mon",
       "status": "published",
-      "order": 6,
+      "order": 8,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 7,
+      "homeOrder": 9,
       "title": {
         "pt-BR": "Monticello Residenziale",
         "en": "Monticello Residenziale",
@@ -1132,10 +1132,10 @@
     {
       "slug": "talls-solutions",
       "status": "published",
-      "order": 7,
+      "order": 9,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 6,
+      "homeOrder": 8,
       "title": {
         "pt-BR": "Talls Solutions",
         "en": "Talls Solutions",
@@ -1190,10 +1190,10 @@
     {
       "slug": "charles-ii-okean",
       "status": "published",
-      "order": 8,
+      "order": 10,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 8,
+      "homeOrder": 10,
       "title": {
         "pt-BR": "Charles II by OKEAN",
         "en": "Charles II by OKEAN",
@@ -1424,10 +1424,10 @@
     {
       "slug": "rdo-val",
       "status": "published",
-      "order": 9,
+      "order": 5,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 9,
+      "homeOrder": 5,
       "needsEditorialReview": true,
       "title": {
         "pt-BR": "Valence Residence",
@@ -1639,10 +1639,10 @@
     {
       "slug": "ld-res",
       "status": "published",
-      "order": 10,
+      "order": 1,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 10,
+      "homeOrder": 1,
       "title": {
         "pt-BR": "Reserva Japandi",
         "en": "Reserva Japandi",
