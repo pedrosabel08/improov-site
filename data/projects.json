@@ -1135,7 +1135,7 @@
       "order": 9,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 8,
+      "homeOrder": 5,
       "title": {
         "pt-BR": "Talls Solutions",
         "en": "Talls Solutions",
@@ -1427,7 +1427,7 @@
       "order": 5,
       "placement": "standard",
       "showOnHome": true,
-      "homeOrder": 5,
+      "homeOrder": 8,
       "needsEditorialReview": true,
       "title": {
         "pt-BR": "Valence Residence",

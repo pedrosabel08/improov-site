@@ -41,7 +41,7 @@
   color: #fff;
 }
 .hero__content p {
-  max-width: 590px;
+  max-width: 800px;
   color: rgba(255, 255, 255, 0.78);
   font-size: var(--text-body);
 }
@@ -252,13 +252,14 @@
     min-height: calc(100svh - 64px);
   }
   .hero--home .hero__content {
-    padding-top: calc(var(--header-height) + 24px);
-    padding-bottom: 88px;
+    padding-top: calc(var(--header-height) + 16px);
+    padding-bottom: 24px;
   }
   .hero--home .hero__content > .eyebrow {
     margin-bottom: 14px;
-    font-size: 0.625rem;
-    letter-spacing: 0.12em;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    letter-spacing: 0.06em;
   }
   .hero--home .hero__content h1 {
     max-width: 540px;
@@ -274,7 +275,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    margin-top: 24px;
+    margin-top: 18px;
   }
   .hero__actions .hero__action {
     min-height: 48px;
@@ -326,7 +327,7 @@
   }
 }
 .section-heading {
-  max-width: 760px;
+  max-width: 880px;
   margin-bottom: clamp(40px, 6vw, 80px);
 }
 .section-heading h2 {
